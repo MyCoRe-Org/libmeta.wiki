@@ -1,4 +1,4 @@
-Demonstration on how to use the APIs:
+Demonstration: How to use the APIs ...
 =====================================
 Example
 -------
